@@ -4,6 +4,8 @@
 # gamma=alpha+beta
 # print("The sum of alpha and beta is:",gamma)
 
+
+
 #arithmetic multiplication
 # price=float(input("Enter product price :"))
 # quantity=float(input("Enter the quantity :"))
@@ -12,12 +14,16 @@
 # final=total+tax
 # print("Final Amt ",final)
 
+
+
 # arithmetic minus
 # original_price=1500
 # discount=15
 # disc_price=(original_price*discount)/100
 # final=original_price-disc_price
 # print("Final amt: ",final)
+
+
 
 # runtime+combination of arithmetic
 # alpha=float(input("Enter the first number: "))

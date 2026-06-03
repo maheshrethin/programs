@@ -1,4 +1,4 @@
-# #cast 1 without passing  variables
+#casting without type
 # Name="aswathi"
 # age=17
 # height=5.0
